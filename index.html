@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://ryham.me/drawarsupport">
+    <link rel="canonical" href="https://ryham.me/drawarsupport">
+    <title>DrawAR Support</title>
+    <style>
+        :root {
+            --bg: #09111b;
+            --panel: rgba(255, 255, 255, 0.08);
+            --text: #f5f8fb;
+            --muted: #b9c7d6;
+            --accent: #4dc2ff;
+            --border: rgba(255, 255, 255, 0.14);
+        }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top left, #0f3d67 0%, rgba(15, 61, 103, 0) 34%),
+                radial-gradient(circle at top right, #0f674f 0%, rgba(15, 103, 79, 0) 28%),
+                var(--bg);
+        }
+        main {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 36px 18px 64px;
+        }
+        .panel {
+            border: 1px solid var(--border);
+            background: var(--panel);
+            backdrop-filter: blur(12px);
+            border-radius: 22px;
+            padding: 24px;
+        }
+        h1, h2 {
+            margin: 0 0 12px;
+        }
+        p, li {
+            color: var(--muted);
+            line-height: 1.65;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        a {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="panel">
+            <h1>DrawAR Support</h1>
+            <p>DrawAR is an augmented reality drawing app that uses on-device hand tracking and ARKit rendering.</p>
+
+            <h2>Requirements</h2>
+            <ul>
+                <li>An ARKit-supported iPhone or iPad</li>
+                <li>Camera access enabled</li>
+                <li>A well-lit environment with visible surfaces for stable tracking</li>
+            </ul>
+
+            <h2>Basic Troubleshooting</h2>
+            <ul>
+                <li>If AR tracking feels unstable, move to a brighter area with more texture in view.</li>
+                <li>If drawing does not start, confirm camera permission is enabled in iOS Settings.</li>
+                <li>If snapshots do not save, confirm Photos access is enabled for DrawAR.</li>
+                <li>If the session becomes unstable, use the in-app reset option and try again.</li>
+            </ul>
+
+            <h2>Privacy</h2>
+            <p>Read the <a href="https://ryham.me/drawarprivacy">DrawAR Privacy Policy</a> to learn how the app handles data.</p>
+
+            <h2>Contact</h2>
+            <p>Email us at <a href="mailto:draw-ar@googlegroups.com">draw-ar@googlegroups.com</a> for support or questions.</p>
+        </div>
+    </main>
+</body>
+</html>
